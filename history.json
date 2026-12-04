@@ -1,7 +1,7 @@
 {
   "symbol": "EURUSD",
   "interval": "1m",
-  "updated_at": "2026-12-04T16:04:15.732978+00:00",
+  "updated_at": "2026-12-04T23:09:25.987897+00:00",
   "candles": [
     {
       "openTime": "2026-10-30T12:40:00Z",
@@ -80481,6 +80481,1006 @@
       "close": 1.084045,
       "volume": 0.0,
       "tickVolume": 120,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:18:00Z",
+      "open": 1.082995,
+      "high": 1.083055,
+      "low": 1.082995,
+      "close": 1.083035,
+      "volume": 0.0,
+      "tickVolume": 24,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:19:00Z",
+      "open": 1.083035,
+      "high": 1.083045,
+      "low": 1.083025,
+      "close": 1.083045,
+      "volume": 0.0,
+      "tickVolume": 13,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:20:00Z",
+      "open": 1.083045,
+      "high": 1.083045,
+      "low": 1.082995,
+      "close": 1.083035,
+      "volume": 0.0,
+      "tickVolume": 23,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:21:00Z",
+      "open": 1.083035,
+      "high": 1.083055,
+      "low": 1.083025,
+      "close": 1.083025,
+      "volume": 0.0,
+      "tickVolume": 25,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:22:00Z",
+      "open": 1.083035,
+      "high": 1.083105,
+      "low": 1.083035,
+      "close": 1.083095,
+      "volume": 0.0,
+      "tickVolume": 39,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:23:00Z",
+      "open": 1.083085,
+      "high": 1.083195,
+      "low": 1.083045,
+      "close": 1.083185,
+      "volume": 0.0,
+      "tickVolume": 85,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:24:00Z",
+      "open": 1.083185,
+      "high": 1.083345,
+      "low": 1.083145,
+      "close": 1.083145,
+      "volume": 0.0,
+      "tickVolume": 76,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:25:00Z",
+      "open": 1.083145,
+      "high": 1.083245,
+      "low": 1.083075,
+      "close": 1.083195,
+      "volume": 0.0,
+      "tickVolume": 69,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:26:00Z",
+      "open": 1.083185,
+      "high": 1.083205,
+      "low": 1.083135,
+      "close": 1.083145,
+      "volume": 0.0,
+      "tickVolume": 45,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:27:00Z",
+      "open": 1.083145,
+      "high": 1.083215,
+      "low": 1.083075,
+      "close": 1.083215,
+      "volume": 0.0,
+      "tickVolume": 52,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:28:00Z",
+      "open": 1.083215,
+      "high": 1.083225,
+      "low": 1.083095,
+      "close": 1.083115,
+      "volume": 0.0,
+      "tickVolume": 41,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:29:00Z",
+      "open": 1.083115,
+      "high": 1.083165,
+      "low": 1.083115,
+      "close": 1.083145,
+      "volume": 0.0,
+      "tickVolume": 41,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:30:00Z",
+      "open": 1.083145,
+      "high": 1.083195,
+      "low": 1.083105,
+      "close": 1.083115,
+      "volume": 0.0,
+      "tickVolume": 34,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:31:00Z",
+      "open": 1.083125,
+      "high": 1.083145,
+      "low": 1.083085,
+      "close": 1.083095,
+      "volume": 0.0,
+      "tickVolume": 38,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:32:00Z",
+      "open": 1.083095,
+      "high": 1.083145,
+      "low": 1.083095,
+      "close": 1.083125,
+      "volume": 0.0,
+      "tickVolume": 45,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:33:00Z",
+      "open": 1.083105,
+      "high": 1.083105,
+      "low": 1.083045,
+      "close": 1.083105,
+      "volume": 0.0,
+      "tickVolume": 40,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:34:00Z",
+      "open": 1.083125,
+      "high": 1.083135,
+      "low": 1.083085,
+      "close": 1.083125,
+      "volume": 0.0,
+      "tickVolume": 29,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:35:00Z",
+      "open": 1.083115,
+      "high": 1.083135,
+      "low": 1.083055,
+      "close": 1.083095,
+      "volume": 0.0,
+      "tickVolume": 44,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:36:00Z",
+      "open": 1.083115,
+      "high": 1.083115,
+      "low": 1.083095,
+      "close": 1.083105,
+      "volume": 0.0,
+      "tickVolume": 12,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:37:00Z",
+      "open": 1.083105,
+      "high": 1.083115,
+      "low": 1.083095,
+      "close": 1.083105,
+      "volume": 0.0,
+      "tickVolume": 21,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:38:00Z",
+      "open": 1.083105,
+      "high": 1.083105,
+      "low": 1.083095,
+      "close": 1.083105,
+      "volume": 0.0,
+      "tickVolume": 9,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:39:00Z",
+      "open": 1.083105,
+      "high": 1.083105,
+      "low": 1.083045,
+      "close": 1.083075,
+      "volume": 0.0,
+      "tickVolume": 13,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:40:00Z",
+      "open": 1.083065,
+      "high": 1.083155,
+      "low": 1.082935,
+      "close": 1.083115,
+      "volume": 0.0,
+      "tickVolume": 47,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:41:00Z",
+      "open": 1.083115,
+      "high": 1.083125,
+      "low": 1.082995,
+      "close": 1.082995,
+      "volume": 0.0,
+      "tickVolume": 38,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:42:00Z",
+      "open": 1.082995,
+      "high": 1.083045,
+      "low": 1.082995,
+      "close": 1.083045,
+      "volume": 0.0,
+      "tickVolume": 23,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:43:00Z",
+      "open": 1.083045,
+      "high": 1.083055,
+      "low": 1.082935,
+      "close": 1.082935,
+      "volume": 0.0,
+      "tickVolume": 38,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:44:00Z",
+      "open": 1.082945,
+      "high": 1.082955,
+      "low": 1.082905,
+      "close": 1.082945,
+      "volume": 0.0,
+      "tickVolume": 29,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:45:00Z",
+      "open": 1.082945,
+      "high": 1.082995,
+      "low": 1.082945,
+      "close": 1.082985,
+      "volume": 0.0,
+      "tickVolume": 58,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:46:00Z",
+      "open": 1.082985,
+      "high": 1.082995,
+      "low": 1.082945,
+      "close": 1.082965,
+      "volume": 0.0,
+      "tickVolume": 43,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:47:00Z",
+      "open": 1.082965,
+      "high": 1.083045,
+      "low": 1.082965,
+      "close": 1.083045,
+      "volume": 0.0,
+      "tickVolume": 21,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:48:00Z",
+      "open": 1.083045,
+      "high": 1.083155,
+      "low": 1.083045,
+      "close": 1.083145,
+      "volume": 0.0,
+      "tickVolume": 37,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:49:00Z",
+      "open": 1.083135,
+      "high": 1.083365,
+      "low": 1.083135,
+      "close": 1.083275,
+      "volume": 0.0,
+      "tickVolume": 36,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:50:00Z",
+      "open": 1.083275,
+      "high": 1.083275,
+      "low": 1.083185,
+      "close": 1.083195,
+      "volume": 0.0,
+      "tickVolume": 46,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:51:00Z",
+      "open": 1.083185,
+      "high": 1.083205,
+      "low": 1.083105,
+      "close": 1.083145,
+      "volume": 0.0,
+      "tickVolume": 41,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:52:00Z",
+      "open": 1.083145,
+      "high": 1.083145,
+      "low": 1.083065,
+      "close": 1.083085,
+      "volume": 0.0,
+      "tickVolume": 35,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:53:00Z",
+      "open": 1.083065,
+      "high": 1.083095,
+      "low": 1.083045,
+      "close": 1.083065,
+      "volume": 0.0,
+      "tickVolume": 32,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:54:00Z",
+      "open": 1.083065,
+      "high": 1.083105,
+      "low": 1.083055,
+      "close": 1.083075,
+      "volume": 0.0,
+      "tickVolume": 21,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:55:00Z",
+      "open": 1.083055,
+      "high": 1.083105,
+      "low": 1.083045,
+      "close": 1.083045,
+      "volume": 0.0,
+      "tickVolume": 57,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:56:00Z",
+      "open": 1.083065,
+      "high": 1.083075,
+      "low": 1.083015,
+      "close": 1.083015,
+      "volume": 0.0,
+      "tickVolume": 30,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:57:00Z",
+      "open": 1.083025,
+      "high": 1.083055,
+      "low": 1.08294,
+      "close": 1.08294,
+      "volume": 0.0,
+      "tickVolume": 51,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:58:00Z",
+      "open": 1.08295,
+      "high": 1.082995,
+      "low": 1.08294,
+      "close": 1.082985,
+      "volume": 0.0,
+      "tickVolume": 32,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T20:59:00Z",
+      "open": 1.082995,
+      "high": 1.083045,
+      "low": 1.082955,
+      "close": 1.082965,
+      "volume": 0.0,
+      "tickVolume": 45,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:00:00Z",
+      "open": 1.08298,
+      "high": 1.083035,
+      "low": 1.08297,
+      "close": 1.083035,
+      "volume": 0.0,
+      "tickVolume": 41,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:01:00Z",
+      "open": 1.083025,
+      "high": 1.083045,
+      "low": 1.082995,
+      "close": 1.083045,
+      "volume": 0.0,
+      "tickVolume": 34,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:02:00Z",
+      "open": 1.083025,
+      "high": 1.083035,
+      "low": 1.083005,
+      "close": 1.083015,
+      "volume": 0.0,
+      "tickVolume": 30,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:03:00Z",
+      "open": 1.083005,
+      "high": 1.083025,
+      "low": 1.08293,
+      "close": 1.08294,
+      "volume": 0.0,
+      "tickVolume": 45,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:04:00Z",
+      "open": 1.08294,
+      "high": 1.082985,
+      "low": 1.08293,
+      "close": 1.082955,
+      "volume": 0.0,
+      "tickVolume": 44,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:05:00Z",
+      "open": 1.082955,
+      "high": 1.082985,
+      "low": 1.08293,
+      "close": 1.082945,
+      "volume": 0.0,
+      "tickVolume": 29,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:06:00Z",
+      "open": 1.082965,
+      "high": 1.082995,
+      "low": 1.082945,
+      "close": 1.082985,
+      "volume": 0.0,
+      "tickVolume": 13,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:07:00Z",
+      "open": 1.082995,
+      "high": 1.082995,
+      "low": 1.082965,
+      "close": 1.082995,
+      "volume": 0.0,
+      "tickVolume": 20,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:08:00Z",
+      "open": 1.083005,
+      "high": 1.083005,
+      "low": 1.082975,
+      "close": 1.082985,
+      "volume": 0.0,
+      "tickVolume": 22,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:09:00Z",
+      "open": 1.082985,
+      "high": 1.082995,
+      "low": 1.08279,
+      "close": 1.08283,
+      "volume": 0.0,
+      "tickVolume": 53,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:10:00Z",
+      "open": 1.08283,
+      "high": 1.08284,
+      "low": 1.08279,
+      "close": 1.08283,
+      "volume": 0.0,
+      "tickVolume": 27,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:11:00Z",
+      "open": 1.08283,
+      "high": 1.082925,
+      "low": 1.08283,
+      "close": 1.082905,
+      "volume": 0.0,
+      "tickVolume": 27,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:12:00Z",
+      "open": 1.082905,
+      "high": 1.082925,
+      "low": 1.082885,
+      "close": 1.082885,
+      "volume": 0.0,
+      "tickVolume": 11,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:13:00Z",
+      "open": 1.082885,
+      "high": 1.082885,
+      "low": 1.082875,
+      "close": 1.082885,
+      "volume": 0.0,
+      "tickVolume": 6,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:14:00Z",
+      "open": 1.082875,
+      "high": 1.082925,
+      "low": 1.082865,
+      "close": 1.082925,
+      "volume": 0.0,
+      "tickVolume": 26,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:15:00Z",
+      "open": 1.082925,
+      "high": 1.082935,
+      "low": 1.082915,
+      "close": 1.082935,
+      "volume": 0.0,
+      "tickVolume": 25,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:16:00Z",
+      "open": 1.082935,
+      "high": 1.082935,
+      "low": 1.082925,
+      "close": 1.082925,
+      "volume": 0.0,
+      "tickVolume": 19,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:17:00Z",
+      "open": 1.082925,
+      "high": 1.082935,
+      "low": 1.08285,
+      "close": 1.08286,
+      "volume": 0.0,
+      "tickVolume": 25,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:18:00Z",
+      "open": 1.08286,
+      "high": 1.08287,
+      "low": 1.082855,
+      "close": 1.082855,
+      "volume": 0.0,
+      "tickVolume": 10,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:19:00Z",
+      "open": 1.082855,
+      "high": 1.082875,
+      "low": 1.082855,
+      "close": 1.082855,
+      "volume": 0.0,
+      "tickVolume": 13,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:20:00Z",
+      "open": 1.082855,
+      "high": 1.082855,
+      "low": 1.082835,
+      "close": 1.082845,
+      "volume": 0.0,
+      "tickVolume": 14,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:21:00Z",
+      "open": 1.082845,
+      "high": 1.082855,
+      "low": 1.082845,
+      "close": 1.082845,
+      "volume": 0.0,
+      "tickVolume": 5,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:22:00Z",
+      "open": 1.082845,
+      "high": 1.082845,
+      "low": 1.082825,
+      "close": 1.082835,
+      "volume": 0.0,
+      "tickVolume": 8,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:23:00Z",
+      "open": 1.082825,
+      "high": 1.08289,
+      "low": 1.082825,
+      "close": 1.08289,
+      "volume": 0.0,
+      "tickVolume": 8,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:24:00Z",
+      "open": 1.08289,
+      "high": 1.08295,
+      "low": 1.082885,
+      "close": 1.082925,
+      "volume": 0.0,
+      "tickVolume": 15,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:25:00Z",
+      "open": 1.082925,
+      "high": 1.082925,
+      "low": 1.082885,
+      "close": 1.082885,
+      "volume": 0.0,
+      "tickVolume": 16,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:26:00Z",
+      "open": 1.082885,
+      "high": 1.082905,
+      "low": 1.082855,
+      "close": 1.082855,
+      "volume": 0.0,
+      "tickVolume": 17,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:27:00Z",
+      "open": 1.082855,
+      "high": 1.082875,
+      "low": 1.082855,
+      "close": 1.082875,
+      "volume": 0.0,
+      "tickVolume": 13,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:28:00Z",
+      "open": 1.082875,
+      "high": 1.082895,
+      "low": 1.082865,
+      "close": 1.082885,
+      "volume": 0.0,
+      "tickVolume": 9,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:29:00Z",
+      "open": 1.082885,
+      "high": 1.082905,
+      "low": 1.082855,
+      "close": 1.082905,
+      "volume": 0.0,
+      "tickVolume": 11,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:30:00Z",
+      "open": 1.082905,
+      "high": 1.08296,
+      "low": 1.082905,
+      "close": 1.08296,
+      "volume": 0.0,
+      "tickVolume": 20,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:31:00Z",
+      "open": 1.08296,
+      "high": 1.083,
+      "low": 1.082925,
+      "close": 1.082925,
+      "volume": 0.0,
+      "tickVolume": 29,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:32:00Z",
+      "open": 1.082925,
+      "high": 1.082945,
+      "low": 1.08288,
+      "close": 1.08288,
+      "volume": 0.0,
+      "tickVolume": 27,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:33:00Z",
+      "open": 1.08288,
+      "high": 1.08288,
+      "low": 1.08283,
+      "close": 1.08284,
+      "volume": 0.0,
+      "tickVolume": 21,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:34:00Z",
+      "open": 1.08284,
+      "high": 1.082865,
+      "low": 1.082835,
+      "close": 1.082865,
+      "volume": 0.0,
+      "tickVolume": 12,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:35:00Z",
+      "open": 1.082865,
+      "high": 1.082895,
+      "low": 1.082865,
+      "close": 1.082875,
+      "volume": 0.0,
+      "tickVolume": 14,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:36:00Z",
+      "open": 1.082875,
+      "high": 1.08293,
+      "low": 1.082875,
+      "close": 1.082895,
+      "volume": 0.0,
+      "tickVolume": 16,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:37:00Z",
+      "open": 1.082895,
+      "high": 1.082905,
+      "low": 1.082875,
+      "close": 1.082875,
+      "volume": 0.0,
+      "tickVolume": 7,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:38:00Z",
+      "open": 1.082875,
+      "high": 1.082905,
+      "low": 1.082875,
+      "close": 1.082875,
+      "volume": 0.0,
+      "tickVolume": 21,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:39:00Z",
+      "open": 1.082875,
+      "high": 1.082875,
+      "low": 1.082855,
+      "close": 1.082865,
+      "volume": 0.0,
+      "tickVolume": 15,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:40:00Z",
+      "open": 1.082855,
+      "high": 1.082875,
+      "low": 1.082835,
+      "close": 1.082835,
+      "volume": 0.0,
+      "tickVolume": 30,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:41:00Z",
+      "open": 1.082835,
+      "high": 1.082865,
+      "low": 1.082815,
+      "close": 1.082815,
+      "volume": 0.0,
+      "tickVolume": 15,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:42:00Z",
+      "open": 1.082815,
+      "high": 1.082815,
+      "low": 1.08271,
+      "close": 1.08272,
+      "volume": 0.0,
+      "tickVolume": 17,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:43:00Z",
+      "open": 1.08272,
+      "high": 1.08274,
+      "low": 1.08268,
+      "close": 1.0827,
+      "volume": 0.0,
+      "tickVolume": 25,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:44:00Z",
+      "open": 1.0827,
+      "high": 1.082715,
+      "low": 1.08266,
+      "close": 1.08266,
+      "volume": 0.0,
+      "tickVolume": 21,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:45:00Z",
+      "open": 1.08266,
+      "high": 1.082725,
+      "low": 1.08266,
+      "close": 1.082715,
+      "volume": 0.0,
+      "tickVolume": 29,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:46:00Z",
+      "open": 1.082715,
+      "high": 1.08285,
+      "low": 1.082715,
+      "close": 1.082805,
+      "volume": 0.0,
+      "tickVolume": 56,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:47:00Z",
+      "open": 1.082795,
+      "high": 1.082805,
+      "low": 1.082755,
+      "close": 1.082765,
+      "volume": 0.0,
+      "tickVolume": 27,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:48:00Z",
+      "open": 1.082765,
+      "high": 1.082805,
+      "low": 1.082755,
+      "close": 1.082795,
+      "volume": 0.0,
+      "tickVolume": 17,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:49:00Z",
+      "open": 1.082795,
+      "high": 1.08283,
+      "low": 1.082765,
+      "close": 1.082775,
+      "volume": 0.0,
+      "tickVolume": 38,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:50:00Z",
+      "open": 1.082775,
+      "high": 1.08283,
+      "low": 1.082775,
+      "close": 1.082815,
+      "volume": 0.0,
+      "tickVolume": 27,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:51:00Z",
+      "open": 1.082825,
+      "high": 1.082825,
+      "low": 1.082775,
+      "close": 1.082785,
+      "volume": 0.0,
+      "tickVolume": 21,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:52:00Z",
+      "open": 1.082785,
+      "high": 1.082805,
+      "low": 1.082775,
+      "close": 1.082775,
+      "volume": 0.0,
+      "tickVolume": 14,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:53:00Z",
+      "open": 1.082785,
+      "high": 1.082805,
+      "low": 1.082765,
+      "close": 1.082785,
+      "volume": 0.0,
+      "tickVolume": 30,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:54:00Z",
+      "open": 1.082785,
+      "high": 1.082795,
+      "low": 1.082775,
+      "close": 1.082785,
+      "volume": 0.0,
+      "tickVolume": 11,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:55:00Z",
+      "open": 1.082775,
+      "high": 1.08282,
+      "low": 1.08275,
+      "close": 1.082765,
+      "volume": 0.0,
+      "tickVolume": 42,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:56:00Z",
+      "open": 1.082765,
+      "high": 1.082785,
+      "low": 1.082745,
+      "close": 1.082755,
+      "volume": 0.0,
+      "tickVolume": 26,
+      "isOpen": false
+    },
+    {
+      "openTime": "2026-12-04T21:57:00Z",
+      "open": 1.082765,
+      "high": 1.082765,
+      "low": 1.082725,
+      "close": 1.082735,
+      "volume": 0.0,
+      "tickVolume": 23,
       "isOpen": false
     }
   ]
